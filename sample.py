@@ -1,0 +1,1 @@
+A computer network is a group of connected devices—like laptops, phones, servers, and printers—that share data, internet access, and resources over cables or Wi-Fi using shared rules (protocols).
